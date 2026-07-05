@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  width: 100%;
+}
+
+.landing-page {
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(20, 40, 25, 0.55), rgba(20, 40, 25, 0.55)),
+    url('https://images.unsplash.com/photo-1466692476868-9ee5a3a3e93b?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.landing-overlay {
+  color: #fff;
+  padding: 24px;
+  max-width: 600px;
+}
+
+.landing-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.landing-tagline {
+  font-size: 1.2rem;
+  margin-bottom: 28px;
+  opacity: 0.95;
+}
+
+.landing-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.get-started-btn {
+  background: #e07a3f;
+  color: #fff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.get-started-btn:hover {
+  background: #c9662f;
+}
+
+.about-link-btn {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 14px 28px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.about-link-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}

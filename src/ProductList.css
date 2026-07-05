@@ -1,0 +1,125 @@
+.product-list-page {
+  min-height: 100vh;
+  background: #f4f8f4;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2e5339;
+  color: #fff;
+  padding: 14px 28px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  font-weight: 500;
+}
+
+.nav-links span {
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.nav-links span.active,
+.nav-links span:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.cart-icon {
+  position: relative;
+  cursor: pointer;
+  font-size: 1.4rem;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #e07a3f;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  font-weight: 700;
+}
+
+.page-title {
+  text-align: center;
+  color: #2e5339;
+  margin: 24px 0 8px;
+}
+
+.category-section {
+  padding: 16px 28px 32px;
+}
+
+.category-title {
+  color: #3d6b4a;
+  border-bottom: 2px solid #cfe3d4;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.plant-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.plant-thumb {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.plant-desc {
+  font-size: 0.85rem;
+  color: #666;
+  min-height: 36px;
+}
+
+.plant-price {
+  font-weight: 700;
+  color: #2e5339;
+  margin: 6px 0 10px;
+}
+
+.add-to-cart-btn {
+  background: #2e5339;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+}
+
+.add-to-cart-btn:disabled {
+  background: #a3b8a8;
+  cursor: not-allowed;
+}

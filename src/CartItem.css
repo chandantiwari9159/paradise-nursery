@@ -1,0 +1,115 @@
+.cart-page {
+  min-height: 100vh;
+  background: #f4f8f4;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 28px;
+}
+
+.cart-title {
+  color: #2e5339;
+  text-align: center;
+}
+
+.cart-total {
+  text-align: center;
+  color: #e07a3f;
+  margin-bottom: 24px;
+}
+
+.empty-cart {
+  text-align: center;
+  color: #666;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cart-item-thumb {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.unit-price {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.quantity-controls button {
+  background: #2e5339;
+  color: #fff;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.item-subtotal {
+  font-weight: 700;
+  color: #2e5339;
+}
+
+.delete-btn {
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  height: fit-content;
+}
+
+.cart-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.continue-btn,
+.checkout-btn {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.continue-btn {
+  background: #cfe3d4;
+  color: #2e5339;
+}
+
+.checkout-btn {
+  background: #e07a3f;
+  color: #fff;
+}
